@@ -1,0 +1,8 @@
+new entry "Zone_MAG_Automaton_Human_Steelwatcher_HellfireCleave_Scroll"
+type "SpellData"
+data "SpellType" "Zone"
+using "Zone_MAG_Automaton_Human_Steelwatcher_HellfireCleave"
+data "Level" "3"
+data "Cooldown" ""
+data "SpellContainerID" ""
+data "UseCosts" "ActionPoint:1;SpellSlotsGroup:1:1:3"
