@@ -58,6 +58,7 @@ Implements additional scrolls that contain scrolls that are high level or not on
 ### Level 5
 
 - Art of War
+- Banishing Smite
 - Danse Macabre
 - Dethrone
 
@@ -74,4 +75,4 @@ Implements additional scrolls that contain scrolls that are high level or not on
 
 ### Level 9
 
-- Power Word Kill  
+- Power Word Kill
