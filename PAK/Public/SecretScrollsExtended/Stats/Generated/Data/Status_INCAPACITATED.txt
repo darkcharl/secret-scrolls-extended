@@ -1,0 +1,7 @@
+new entry "SSE_POSSESSING"
+type "StatusData"
+data "StatusType" "INCAPACITATED"
+using "LOW_GHOST_DISAPPEAR"
+data "Description" "2552dae8-5e03-5b6c-ada8-00922f2868c8;1"
+data "OnApplyFunctors" ""
+data "OnRemoveFunctors" ""

@@ -1,0 +1,5 @@
+new entry "SSE_ShieldOfScreams"
+type "PassiveData"
+using "UND_Nere_ShieldOfScreams"
+data "Description" "5ea3d2dd-3ca1-5189-9aa1-771628f34148;1"
+data "StatsFunctors" "DealDamage(SWAP,2d6,Psychic,Magical)"
