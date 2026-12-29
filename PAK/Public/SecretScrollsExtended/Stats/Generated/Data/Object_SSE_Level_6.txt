@@ -7,6 +7,7 @@ data "ObjectCategory" "MagicScroll_6"
 data "Rarity" "VeryRare"
 data "MinAmount" "1"
 data "MaxAmount" "1"
+data "Priority" "1"
 
 new entry "OBJ_Scroll_FleshToGold"
 type "Object"
@@ -26,6 +27,7 @@ data "ObjectCategory" "MagicScroll_6;MagicScroll_Illusion_6;MagicScroll_Protecti
 data "Rarity" "VeryRare"
 data "MinAmount" "1"
 data "MaxAmount" "1"
+data "Priority" "1"
 
 new entry "OBJ_Scroll_PlanarAllyCambion"
 type "Object"
