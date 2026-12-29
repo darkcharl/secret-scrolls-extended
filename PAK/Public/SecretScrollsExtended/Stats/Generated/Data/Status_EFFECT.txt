@@ -1,0 +1,6 @@
+new entry "SSE_CHAINS_OF_TYRANNY"
+type "StatusData"
+data "StatusType" "EFFECT"
+using "WYR_GORTASH_CHAINSOFTYRANNY"
+data "Icon" "Spell_SSE_TyrantsBindings"
+data "OnRemoveFunctors" "RemoveStatus(SSE_CHAINS_OF_TYRANNY_LABEL)"
