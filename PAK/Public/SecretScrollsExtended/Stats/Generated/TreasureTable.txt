@@ -68,3 +68,42 @@ new treasuretable "LOW_Legendary_HoH_Treasure"
 CanMerge 1
 new subtable "1,1"
 object category "I_OBJ_Scroll_PowerWordKill",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_Dethrone",1,0,0,0,0,0,0,0
+
+new treasuretable "UND_MycoVillage_DeadDrowHermit_Backpack"
+CanMerge 1
+new subtable "1,1"
+object category "I_OBJ_Scroll_RayOfFear",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_WoundingRay",1,0,0,0,0,0,0,0
+
+new treasuretable "SCL_TollHouseCollectorRichChest_Treasure"
+CanMerge 1
+new subtable "1,1"
+object category "I_OBJ_Scroll_FleshToGold",1,0,0,0,0,0,0,0
+
+new treasuretable "S_SHA_SilentLibrary_HiddenStash"
+CanMerge 1
+new subtable "1,1"
+object category "I_OBJ_Scroll_BeckoningDarkness",1,0,0,0,0,0,0,0
+
+new treasuretable "SHA_Necromancer"
+CanMerge 1
+new subtable "1,1"
+object category "I_OBJ_Scroll_DanseMacabre",1,0,0,0,0,0,0,0
+
+new treasuretable "MOO_KethericCombat_Chest"
+CanMerge 1
+new subtable "1,1"
+object category "I_OBJ_Scroll_HowlOfTheDead",1,0,0,0,0,0,0,0
+
+new treasuretable "LOW_RamazithsTower_Lorroakan"
+CanMerge 1
+new subtable "1,1"
+object category "I_OBJ_Scroll_KereskasFavour",1,0,0,0,0,0,0,0
+
+new treasuretable "LOW_CountingShouse_Vault9_Treasure"
+CanMerge 1
+new subtable "0,3;1,1"
+object category "I_OBJ_Scroll_ArtOfWar",1,0,0,0,0,0,0,0

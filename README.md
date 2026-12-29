@@ -6,15 +6,25 @@ Implements additional scrolls that contain scrolls that are high level or not on
 
 **Spoilers ahead!**
 
-Most scrolls can turn up in loot and at traders, alongside the game's own scrolls of the same level. Some are never sold or found that way. They are hidden close to the character whose spell they hold:
+Most scrolls can turn up in loot and at traders, alongside the game's own scrolls of the same level. Some are never sold or found that way. They are hidden in particular places, most of them close to the character whose spell they hold:
 
 | Place | Scrolls |
 |---|---|
+| Backpack near the dead drow, Myconid Colony | Ray of Fear, Wounding Ray |
 | Nere's supply chest, Grymforge | Shield of Screams |
+| Locked chest, Reithwin toll house | Flesh to Gold |
+| Hidden stash, Silent Library | Beckoning Darkness |
+| Balthazar | Danse Macabre |
 | Secret room, Moonrise Towers | Lunar Smite |
+| Ketheric's chest, roof of Moonrise Towers | Howl of the Dead |
 | Helsik's chest, Devil's Fee | Keeper's Fee, Promise of Wealth, Summon Gilded Hellsboar |
 | Gortash's chest, Wyrm's Rock | The Closed Fist of Bane, Tyrant's Bindings |
 | The dead girl's chest, Cazador's palace | Malefic Possession |
+| Lorroakan, Ramazith's Tower | Kereska's Favour |
+| Treasure pile, House of Hope | Dethrone |
+| High security vault no. 9, Counting House | Artistry of War (1 in 4 chance) |
+
+The game's own Artistry of War and Dethrone scrolls can still be found in the vaults under Sorcerous Sundries.
 
 Level 9 scrolls are never sold or found in ordinary loot. There are only four places to look, all in Act 3:
 
@@ -24,6 +34,8 @@ Level 9 scrolls are never sold or found in ordinary loot. There are only four pl
 | High security vault no. 8, Counting House | One at random |
 | Mystra's chest, Stormshore Tabernacle | Formsculpt: Tressym |
 | Treasure pile, House of Hope | Power Word Kill |
+
+Stealing from the temple's offering chests angers the gods. Bring Remove Curse.
 
 A chest you have already opened in a saved game may not receive its new scroll.
 
