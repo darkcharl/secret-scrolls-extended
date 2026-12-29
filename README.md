@@ -21,9 +21,11 @@ Implements additional scrolls that contain scrolls that are high level or not on
 - Find Familiar: Quasit
 - Ghoulish Touch
 - Lunar Bulwark
+- Lunar Smite
 - Mind Tax
 - Selûne's Dream
 - Shar's Aegis
+- Shield of Screams
 - Stand Like Stone
 - Thorn Blade Ensnaring Strike
 - Tightening Orbit
@@ -61,13 +63,19 @@ Implements additional scrolls that contain scrolls that are high level or not on
 - Banishing Smite
 - Danse Macabre
 - Dethrone
+- Keeper's Fee
+- Malefic Possession
+- Summon Gilded Hellsboar
 
 ### Level 6
 
+- The Closed Fist of Bane
 - Conjure Shadow Lantern Wraith
 - Planar Ally: Cambion
 - Flesh to Gold
+- Promise of Wealth
 - True Seeing
+- Tyrant's Bindings
 
 ### Level 7
 
@@ -75,4 +83,7 @@ Implements additional scrolls that contain scrolls that are high level or not on
 
 ### Level 9
 
+- Divine Revelry
+- Formsculpt: Tressym
 - Power Word Kill
+- Power Word: Ruin
