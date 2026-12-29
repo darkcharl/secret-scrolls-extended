@@ -6,7 +6,7 @@ Implements additional scrolls that contain scrolls that are high level or not on
 
 **Spoilers ahead!**
 
-Most scrolls can turn up in loot and at traders, alongside the game's own scrolls of the same level. Some are also hidden close to the character whose spell they hold, and one copy is always there:
+Most scrolls can turn up in loot and at traders, alongside the game's own scrolls of the same level. Some are never sold or found that way. They are hidden close to the character whose spell they hold:
 
 | Place | Scrolls |
 |---|---|
