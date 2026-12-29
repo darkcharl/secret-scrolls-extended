@@ -1,0 +1,5 @@
+new entry "SSE_FORMSCULPT_TRESSYM"
+type "StatusData"
+data "StatusType" "POLYMORPHED"
+using "EPI_POLYMOPH_TRESSYM"
+data "Icon" "Spell_SSE_FormsculptTressym"

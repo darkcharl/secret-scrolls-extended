@@ -50,6 +50,7 @@ data "SpellAnimation" "3ff87abf-1ea1-4c32-aadf-c822d74c7dc0,,;,,;1063ac71-be5e-4
 data "Icon" "Spell_SSE_PowerWordRuin"
 data "SpellFlags" "HasVerbalComponent;HasSomaticComponent;IsHarmful;IsSpell"
 data "Description" "779e7390-026f-5714-840d-79f8af89a0cc;1"
+data "ExtraDescription" "4ba7c71a-f2ec-5c55-b93c-b92b67a51917;1"
 
 new entry "Projectile_SSE_ClosedFistOfBane"
 type "SpellData"
