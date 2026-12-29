@@ -4,6 +4,8 @@ new subtable "1,1"
 object category "MagicScroll_7",1,0,0,0,0,0,0,0
 new subtable "1,1"
 object category "MagicScroll_8",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "MagicScroll_9",1,0,0,0,0,0,0,0
 
 new treasuretable "LOW_OmeluumSupplies_Reward"
 CanMerge 1
@@ -25,3 +27,44 @@ new subtable "1,1"
 object category "MagicScroll_8",1,0,0,0,0,0,0,0
 new subtable "1,1"
 object category "MagicScroll_9",1,0,0,0,0,0,0,0
+
+new treasuretable "UND_KC_Supplies_NereChest"
+CanMerge 1
+new subtable "1,1"
+object category "I_OBJ_Scroll_ShieldOfScreams",1,0,0,0,0,0,0,0
+
+new treasuretable "MOO_SecretStudyTreasure_Chest"
+CanMerge 1
+new subtable "1,1"
+object category "I_OBJ_Scroll_LunarSmite",1,0,0,0,0,0,0,0
+
+new treasuretable "LOW_DevilsFee_HelsikChest_Treasure"
+CanMerge 1
+new subtable "1,1"
+object category "I_OBJ_Scroll_PromiseOfWealth",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_KeepersFee",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_SummonGildedHellsboar",1,0,0,0,0,0,0,0
+
+new treasuretable "WYR_Legendary_Gortash_Treasure"
+CanMerge 1
+new subtable "1,1"
+object category "I_OBJ_Scroll_TyrantsBindings",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_OBJ_Scroll_ClosedFistOfBane",1,0,0,0,0,0,0,0
+
+new treasuretable "LOW_CazadorPalace_DeadGirlChest_Treasure"
+CanMerge 1
+new subtable "1,1"
+object category "I_OBJ_Scroll_Possession",1,0,0,0,0,0,0,0
+
+new treasuretable "LOW_StormshoreTabernacle_Mystra_Treasure"
+CanMerge 1
+new subtable "1,1"
+object category "I_OBJ_Scroll_FormsculptTressym",1,0,0,0,0,0,0,0
+
+new treasuretable "LOW_Legendary_HoH_Treasure"
+CanMerge 1
+new subtable "1,1"
+object category "I_OBJ_Scroll_PowerWordKill",1,0,0,0,0,0,0,0

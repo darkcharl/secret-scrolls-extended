@@ -2,6 +2,31 @@
 
 Implements additional scrolls that contain scrolls that are high level or not on the spell lists of base game classes.
 
+## Where to find the scrolls
+
+**Spoilers ahead!**
+
+Most scrolls can turn up in loot and at traders, alongside the game's own scrolls of the same level. Some are also hidden close to the character whose spell they hold, and one copy is always there:
+
+| Place | Scrolls |
+|---|---|
+| Nere's supply chest, Grymforge | Shield of Screams |
+| Secret room, Moonrise Towers | Lunar Smite |
+| Helsik's chest, Devil's Fee | Keeper's Fee, Promise of Wealth, Summon Gilded Hellsboar |
+| Gortash's chest, Wyrm's Rock | The Closed Fist of Bane, Tyrant's Bindings |
+| The dead girl's chest, Cazador's palace | Malefic Possession |
+
+Level 9 scrolls are never sold or found in ordinary loot. There are only four places to look, all in Act 3:
+
+| Place | Scroll |
+|---|---|
+| Mystra vault, Sorcerous Sundries | One at random |
+| High security vault no. 8, Counting House | One at random |
+| Mystra's chest, Stormshore Tabernacle | Formsculpt: Tressym |
+| Treasure pile, House of Hope | Power Word Kill |
+
+A chest you have already opened in a saved game may not receive its new scroll.
+
 ## Spells
 
 
