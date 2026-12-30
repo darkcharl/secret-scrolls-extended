@@ -1,0 +1,7 @@
+new entry "Rush_SSE_LanceCharge"
+type "SpellData"
+data "SpellType" "Rush"
+using "Rush_GoldenLance"
+data "Icon" "Action_Rush"
+data "TooltipDamageList" "DealDamage(3d6,Piercing)"
+data "TooltipAttackSave" ""

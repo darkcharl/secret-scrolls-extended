@@ -17,7 +17,7 @@ Most scrolls can turn up in loot and at traders, alongside the game's own scroll
 | Balthazar | Danse Macabre |
 | Secret room, Moonrise Towers | Lunar Smite |
 | Ketheric's chest, roof of Moonrise Towers | Howl of the Dead |
-| Helsik's chest, Devil's Fee | Keeper's Fee, Promise of Wealth, Summon Gilded Hellsboar |
+| Helsik's chest, Devil's Fee | Keeper's Fee, Promise of Wealth, Summon Gilded Servant |
 | Gortash's chest, Wyrm's Rock | The Closed Fist of Bane, Tyrant's Bindings |
 | The dead girl's chest, Cazador's palace | Malefic Possession |
 | Lorroakan, Ramazith's Tower | Kereska's Favour |
@@ -102,7 +102,7 @@ A chest you have already opened in a saved game may not receive its new scroll.
 - Dethrone
 - Keeper's Fee
 - Malefic Possession
-- Summon Gilded Hellsboar
+- Summon Gilded Servant
 
 ### Level 6
 
